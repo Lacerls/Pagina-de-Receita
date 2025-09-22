@@ -1,4 +1,4 @@
-body{
+body, html{
     font-family: 'Lato', Arial, Helvetica, sans-serif;
     margin: 0;
     padding: 0;
@@ -42,6 +42,7 @@ body{
     max-width: 800px;
     margin: auto;
     margin-top: 50px;
+    padding: 0 40px;
     color: #ff6b28;
 }
 
@@ -49,8 +50,16 @@ body{
     max-width: 600px;
     margin: auto;
     font-weight: 500;
+    padding: 10px 40px;
     list-style-position: inside;
     line-height: 2;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+.list_ingredientes:hover{
+    box-shadow: 8px 8px 15px 12px rgba(205, 205, 205, 0.25);
+    cursor: url(".images/cursor_ingredientes.png"), default;
 }
 
 .ingredientes{
@@ -84,10 +93,23 @@ button:hover{
     list-style-position: inside;
     line-height: 2;
 }
+
+.preparo:hover{
+    box-shadow: 8px 8px 15px 12px rgba(205, 205, 205, 0.25);
+    cursor: url(".images/cursor_preparo.png"), auto;
+}
+
 .adicionais{
     max-width: 600px;
     margin: auto;
-    /* font-weight: 600; */
+    border-radius: 20px;
+    padding: 10px 40px;
+    margin-top: 10px;
+}
+
+.adicionais:hover{
+    box-shadow: 8px 8px 15px 12px rgba(205, 205, 205, 0.25);
+    cursor: url(".images/cursor_instruces.png"), auto;
 }
 
 footer{
