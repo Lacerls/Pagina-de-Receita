@@ -109,7 +109,7 @@ button:hover{
 
 .adicionais:hover{
     box-shadow: 8px 8px 15px 12px rgba(205, 205, 205, 0.25);
-    cursor: url("./images/cursor_intrucoes.png"), auto;
+    cursor: url("./images/cursor_instrucoes.png"), auto;
 }
 
 footer{
